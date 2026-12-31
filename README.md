@@ -2,6 +2,13 @@
 
 Este é um projeto base para testes automatizados utilizando o **Cypress**.
 
+## O que eu fiz
+
+A base do projeto é do professor. Eu fiz:
+
+- os testes de Intercept, com respostas e erros simulados: `cypress/e2e/teste-intercept.cy.js`
+- os testes de App Actions, com login por comando e por API: `cypress/e2e/teste-app-actions.cy.js`
+
 ## 🧩 Pré-requisitos
 
 Antes de começar, certifique-se de ter instalado:
